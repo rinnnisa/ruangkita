@@ -12,5 +12,5 @@ COPY . .
 RUN composer install --no-dev --optimize-autoloader
 RUN chmod +x docker-entrypoint.sh
 
-EXPOSE 10000
+EXPOSE 7860
 CMD ["./docker-entrypoint.sh"]
